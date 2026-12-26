@@ -1,10 +1,11 @@
 # LymoPhone Proto-1
 
-![LymoPhone Proto-1 + OrbitalOS 2.0](assets/LymoPhone_Proto1_3D_Thumbnail.jpg)
+![LymoPhone Proto-1 Winter Launch](assets/LymoPhone_Proto1_Winter_Photo.jpg)
 
 **LymoPhone Proto-1** — компактный DIY-смартфон на базе классической платы **ESP32-2432S028R (CYD 2.8")** в 3D-печатном корпусе без поддержек, с аккумулятором **LiPo 1000 mAh**, встроенным **мини-динамиком**, шахтой для **стилуса 80 мм** и прошивкой **OrbitalOS 2.0 (ревизия LymoPhone Proto-1)**.
 
-> ⚠️ **Статус репозитория:** приватная подготовка к релизу (`v1.0`).
+- 🎬 **3D-презентация:** [youtu.be/Yipg41EGq9k](https://youtu.be/Yipg41EGq9k)
+- 📦 **Скачать всё (STL + AutoFlasher + .bin):** [Release v1.0](https://github.com/justLymodev/LymoPhone-Proto1/releases/tag/v1.0)
 
 ---
 
